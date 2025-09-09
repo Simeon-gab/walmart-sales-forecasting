@@ -1,0 +1,7 @@
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore temporary files
+*.pyc
+__pycache__/
+.DS_Store
